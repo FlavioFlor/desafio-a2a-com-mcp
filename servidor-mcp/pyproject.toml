@@ -1,0 +1,16 @@
+[project]
+name = "central-de-salas"
+version = "1.0.0"
+description = "Servidor MCP (Streamable HTTP, 2026-07-28) da Central de Salas da Hill Valley Tech"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.3.0",
+    "uvicorn==0.56.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["servidor"]
